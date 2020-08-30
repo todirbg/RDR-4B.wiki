@@ -1,6 +1,6 @@
 ##  1. Understand the limitations
 
-The OpenWXR plugin gets the weather info by “stealing” X-Plane frame buffer. The weather is red from an EFIS display placed in the 3D cockpit texture. The plugin overrides the EFIS controls to display only weather info. This means that you can not have both EFIS and OpenWXR in your plane! The plugin is suited only for planes that do not use EFIS.  In order to read the frame buffer correctly the plugin overrides the lighting of the EFIS so you can not use the “sim/cockpit2/switches/instrument_brightness_ratio” dataref and all connected to it for anything else.
+The OpenWXR plugin gets the weather info by “stealing” X-Plane frame buffer. The weather is read from an EFIS display placed in the 3D cockpit texture. The plugin overrides the EFIS controls to display only weather info. This means that you can not have both EFIS and OpenWXR in your plane! The plugin is suited only for planes that do not use EFIS.  In order to read the frame buffer correctly the plugin overrides the lighting of the EFIS so you can not use the “sim/cockpit2/switches/instrument_brightness_ratio” dataref and all connected to it for anything else.
 
 ##  2. Place the plugins in your plane plugin folder and the folder containing objects in your objects folder.
  Place sample OpenWXR.cfg in OpenWXR folder.
